@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 3&4 Order System</title>
+    <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+    <header>
+        <h1>Customer Info</h1>
+    </header>
+    <main>
+        <div id="left">
+            <form name="custform" action="#" method="post" onsubmit="return processForm();">
+                <fieldset>
+                    <legend>Add Customer Info</legend>
+                    <div>
+                        <label>Name: </label>
+                        <input type="text" name="cname" id="cname"/>
+                    </div>
+
+                    <div>
+                        <label>Product Type: </label>
+                        <select name="ptype" id="ptype">
+                            <option value="laptop">Laptop</option>
+                            <option value="tablet">Tablet</option>
+                            <option value="phone">Phone</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label>Quantity: </label>
+                        <input type="number" name="qty" id="qty"/>
+                    </div>
+
+                    <div>
+                        <label>Promo Code</label>
+                        <input type="text" name="pcode" id="pcode"/>
+                    </div>
+
+                    <div>
+                        <label>Postal Code: </label>
+                        <input type="text" name="postal" id="postal"/>
+                    </div>
+
+                    <div>
+                        <label>Phone: </label>
+                        <input type="text" name="phone" id="phone"/>
+                    </div>
+
+                    <div id="formSubmit">
+                        <input type="submit" value="Submit"/>
+                        <input type="reset" value="Reset"/>
+                    </div>
+                </fieldset>
+            </form>
+        </div>
+        <div id ="right"></div>
+
+        <div id="summary"></div>
+    </main>
+
+    <script src="js/script.js"></script>
+
+    
+</body>
+</html>
